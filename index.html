@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>m2ai | AI Research Lab</title>
+    <meta name="description" content="m2ai is a cutting-edge AI research lab pushing the boundaries of machine learning, deep learning, and artificial intelligence.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'><stop offset='0%25' style='stop-color:%238b5cf6'/><stop offset='100%25' style='stop-color:%2306b6d4'/></linearGradient></defs><rect width='100' height='100' rx='20' fill='url(%23g)'/><text x='50' y='68' text-anchor='middle' font-family='system-ui' font-size='45' font-weight='bold' fill='white'>m2</text></svg>">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-text">m2<span class="logo-accent">ai</span></span>
+            </a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#research" class="nav-link">Research</a></li>
+                <li><a href="#publications" class="nav-link">Publications</a></li>
+                <li><a href="#community" class="nav-link">Community</a></li>
+                <li><a href="#team" class="nav-link">Team</a></li>
+                <li><a href="#blog" class="nav-link">Blog</a></li>
+                <li><a href="#cohorts" class="nav-link">Cohorts</a></li>
+            </ul>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="hero-gradient"></div>
+            <div class="hero-particles" id="particles"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                Open Research Initiative
+            </div>
+            <h1 class="hero-title">
+                Advancing AI Through
+                <span class="gradient-text">Open Research</span>
+            </h1>
+            <p class="hero-subtitle">
+                We are a collective of researchers pushing the boundaries of machine learning,
+                deep learning, and artificial intelligence. Committed to open science and
+                democratizing AI knowledge.
+            </p>
+            <div class="hero-cta">
+                <a href="#research" class="btn btn-primary">Explore Our Research</a>
+                <a href="#cohorts" class="btn btn-secondary">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 20px; height: 20px; margin-right: 8px;">
+                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="9" cy="7" r="4"></circle>
+                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                    </svg>
+                    Join a Cohort
+                </a>
+                <a href="#" class="btn btn-discord">
+                    <svg viewBox="0 0 24 24" fill="currentColor" style="width: 20px; height: 20px; margin-right: 8px;">
+                        <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
+                    </svg>
+                    Join our Discord
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <div class="stat-value">
+                        <span class="stat-number" data-count="15">0</span><span class="stat-suffix">+</span>
+                    </div>
+                    <span class="stat-label">Research Papers</span>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">
+                        <span class="stat-number" data-count="6">0</span>
+                    </div>
+                    <span class="stat-label">Core Researchers</span>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">
+                        <span class="stat-number" data-count="500">0</span><span class="stat-suffix">+</span>
+                    </div>
+                    <span class="stat-label">Community Members</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll to explore</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Research Section -->
+    <section class="section research" id="research">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">What We Do</span>
+                <h2 class="section-title">Research Areas</h2>
+                <p class="section-subtitle">
+                    Our research spans multiple domains of artificial intelligence,
+                    with a focus on practical applications and theoretical advancements.
+                </p>
+            </div>
+            <div class="research-grid">
+                <div class="research-card">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                            <path d="M2 17l10 5 10-5"/>
+                            <path d="M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3>Large Language Models</h3>
+                    <p>Developing efficient fine-tuning techniques, prompt engineering strategies, and novel architectures for next-generation language models.</p>
+                    <div class="card-tags">
+                        <span>LLMs</span>
+                        <span>NLP</span>
+                        <span>Transformers</span>
+                    </div>
+                </div>
+                <div class="research-card">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="3"/>
+                            <path d="M12 1v6m0 6v10"/>
+                            <path d="M1 12h6m6 0h10"/>
+                            <path d="M4.22 4.22l4.24 4.24m7.08 7.08l4.24 4.24"/>
+                            <path d="M19.78 4.22l-4.24 4.24m-7.08 7.08l-4.24 4.24"/>
+                        </svg>
+                    </div>
+                    <h3>AI Agents</h3>
+                    <p>Building autonomous agents capable of reasoning, planning, and executing complex tasks through multi-step decision making.</p>
+                    <div class="card-tags">
+                        <span>Agents</span>
+                        <span>RAG</span>
+                        <span>Tool Use</span>
+                    </div>
+                </div>
+                <div class="research-card">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="2" width="20" height="8" rx="2"/>
+                            <rect x="2" y="14" width="20" height="8" rx="2"/>
+                            <line x1="6" y1="6" x2="6.01" y2="6"/>
+                            <line x1="6" y1="18" x2="6.01" y2="18"/>
+                        </svg>
+                    </div>
+                    <h3>Distributed Training & Inference</h3>
+                    <p>Optimizing large-scale model training and inference across distributed systems with efficient parallelization, serving, and communication strategies.</p>
+                    <div class="card-tags">
+                        <span>Ray</span>
+                        <span>DeepSpeed</span>
+                        <span>FSDP</span>
+                        <span>vLLM</span>
+                    </div>
+                </div>
+                <div class="research-card">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                            <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+                            <line x1="12" y1="22.08" x2="12" y2="12"/>
+                        </svg>
+                    </div>
+                    <h3>Deep Learning</h3>
+                    <p>Advancing neural network architectures, optimization techniques, and representation learning for various AI applications.</p>
+                    <div class="card-tags">
+                        <span>CNNs</span>
+                        <span>Vision</span>
+                        <span>Multimodal</span>
+                    </div>
+                </div>
+                <div class="research-card">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        </svg>
+                    </div>
+                    <h3>AI Safety & Alignment</h3>
+                    <p>Researching methods to ensure AI systems remain safe, interpretable, and aligned with human values and intentions.</p>
+                    <div class="card-tags">
+                        <span>Safety</span>
+                        <span>RLHF</span>
+                        <span>Ethics</span>
+                    </div>
+                </div>
+                <div class="research-card">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+                        </svg>
+                    </div>
+                    <h3>Applied ML</h3>
+                    <p>Bringing cutting-edge research to real-world applications in healthcare, education, and sustainable development.</p>
+                    <div class="card-tags">
+                        <span>Healthcare</span>
+                        <span>EdTech</span>
+                        <span>Climate</span>
+                    </div>
+                </div>
+                <div class="research-card">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M12 6v6l4 2"/>
+                            <path d="M8 12h.01"/>
+                            <path d="M16 12h.01"/>
+                            <path d="M12 16h.01"/>
+                        </svg>
+                    </div>
+                    <h3>RL in LLMs</h3>
+                    <p>Applying reinforcement learning techniques to improve language model capabilities through RLHF, DPO, and reward modeling for better alignment and performance.</p>
+                    <div class="card-tags">
+                        <span>RLHF</span>
+                        <span>DPO</span>
+                        <span>PPO</span>
+                        <span>Reward Models</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Publications Section -->
+    <section class="section publications" id="publications">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Work</span>
+                <h2 class="section-title">Publications</h2>
+                <p class="section-subtitle">
+                    Peer-reviewed research published at top conferences and journals.
+                </p>
+            </div>
+            <div class="publications-list">
+                <article class="publication-card featured">
+                    <div class="pub-venue aacl">AACL 2025 (Main)</div>
+                    <h3 class="pub-title">DSBC: Data Science Task Benchmarking with Context Engineering</h3>
+                    <p class="pub-authors">R.M.R. Kadiyala, S. Gupta, J. Purbey, S. Debnath, et al.</p>
+                    <p class="pub-abstract">A comprehensive benchmark for evaluating data science capabilities of LLMs through context engineering, providing standardized evaluation across diverse data science tasks.</p>
+                    <div class="pub-links">
+                        <a href="https://arxiv.org/abs/2507.23336" target="_blank" class="pub-link">Paper</a>
+                        <a href="#" class="pub-link">Code</a>
+                        <a href="#" class="pub-link">BibTeX</a>
+                    </div>
+                </article>
+                <article class="publication-card featured">
+                    <div class="pub-venue aacl">AACL 2025 (Main)</div>
+                    <h3 class="pub-title">Uncovering Cultural Representation Disparities in Vision-Language Models</h3>
+                    <p class="pub-authors">R.M.R. Kadiyala, S. Gupta, J. Purbey, S. Yadav, S. Debnath, A. Salamanca, et al.</p>
+                    <p class="pub-abstract">An investigation into cultural biases in vision-language models, revealing significant disparities in how different cultures are represented and understood.</p>
+                    <div class="pub-links">
+                        <a href="https://arxiv.org/abs/2505.14729" target="_blank" class="pub-link">Paper</a>
+                        <a href="#" class="pub-link">Code</a>
+                        <a href="#" class="pub-link">BibTeX</a>
+                    </div>
+                </article>
+                <article class="publication-card featured">
+                    <div class="pub-venue aacl-findings">AACL 2025 (Findings)</div>
+                    <h3 class="pub-title">Improving Multilingual Capabilities with Cultural and Local Knowledge in Large Language Models</h3>
+                    <p class="pub-authors">R.M.R. Kadiyala, S. Gupta, J. Purbey, S. Debnath, et al.</p>
+                    <p class="pub-abstract">Enhancing LLM multilingual capabilities through cultural and local knowledge integration while maintaining strong native language performance.</p>
+                    <div class="pub-links">
+                        <a href="https://arxiv.org/abs/2504.09753" target="_blank" class="pub-link">Paper</a>
+                        <a href="#" class="pub-link">Code</a>
+                        <a href="#" class="pub-link">BibTeX</a>
+                    </div>
+                </article>
+                <article class="publication-card">
+                    <div class="pub-venue">arXiv 2025</div>
+                    <h3 class="pub-title">Robust and Fine-grained Detection of AI Generated Texts</h3>
+                    <p class="pub-authors">R.M.R. Kadiyala, S. Pullakhandam, K. Mehreen, D. Sharma, S. Gupta, et al.</p>
+                    <p class="pub-abstract">A comprehensive approach to detecting machine-generated text with fine-grained classification, achieving robust performance across different AI models and domains.</p>
+                    <div class="pub-links">
+                        <a href="https://arxiv.org/abs/2504.11952" target="_blank" class="pub-link">Paper</a>
+                        <a href="#" class="pub-link">Code</a>
+                        <a href="#" class="pub-link">BibTeX</a>
+                    </div>
+                </article>
+                <article class="publication-card">
+                    <div class="pub-venue">WASSA 2024</div>
+                    <h3 class="pub-title">Cross-lingual Emotion Detection through Large Language Models</h3>
+                    <p class="pub-authors">R.M.R. Kadiyala</p>
+                    <p class="pub-abstract">Leveraging large language models for cross-lingual emotion detection, enabling emotional understanding across multiple languages with minimal language-specific training.</p>
+                    <div class="pub-links">
+                        <a href="https://arxiv.org/abs/2410.15974" target="_blank" class="pub-link">Paper</a>
+                        <a href="#" class="pub-link">Code</a>
+                        <a href="#" class="pub-link">BibTeX</a>
+                    </div>
+                </article>
+                <article class="publication-card">
+                    <div class="pub-venue">SemEval 2024</div>
+                    <h3 class="pub-title">Black-Box Word-Level Text Boundary Detection in Partially Machine Generated Texts</h3>
+                    <p class="pub-authors">R.M.R. Kadiyala</p>
+                    <p class="pub-abstract">A novel approach to detecting the boundaries between human-written and machine-generated text at the word level, enabling fine-grained attribution in hybrid documents.</p>
+                    <div class="pub-links">
+                        <a href="https://arxiv.org/abs/2410.16659" target="_blank" class="pub-link">Paper</a>
+                        <a href="#" class="pub-link">Code</a>
+                        <a href="#" class="pub-link">BibTeX</a>
+                    </div>
+                </article>
+                <article class="publication-card">
+                    <div class="pub-venue">FinNLP 2025</div>
+                    <h3 class="pub-title">1-800-SHARED-TASKS at the Financial Misinformation Detection Challenge</h3>
+                    <p class="pub-authors">J. Purbey, S. Gupta, N. Manali, S. Pullakhandam, D. Sharma, A. Srivastava, et al.</p>
+                    <p class="pub-abstract">A system for detecting financial misinformation using ensemble methods and transformer architectures, achieving competitive results in the shared task.</p>
+                    <div class="pub-links">
+                        <a href="#" class="pub-link">Paper</a>
+                        <a href="#" class="pub-link">Code</a>
+                        <a href="#" class="pub-link">BibTeX</a>
+                    </div>
+                </article>
+                <article class="publication-card">
+                    <div class="pub-venue">SMM4H 2024</div>
+                    <h3 class="pub-title">Ensembles of Transformers and Large Language Models for Medical Text Classification</h3>
+                    <p class="pub-authors">R.M.R. Kadiyala, P. Rao</p>
+                    <p class="pub-abstract">An ensemble approach combining transformers and LLMs for medical text classification tasks including adverse drug event detection and health-related social media mining.</p>
+                    <div class="pub-links">
+                        <a href="https://arxiv.org/abs/2410.15998" target="_blank" class="pub-link">Paper</a>
+                        <a href="#" class="pub-link">Code</a>
+                        <a href="#" class="pub-link">BibTeX</a>
+                    </div>
+                </article>
+            </div>
+            <div class="publications-cta">
+                <a href="#" class="btn btn-outline">View All Publications</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Section -->
+    <section class="section community" id="community">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Collaborations</span>
+                <h2 class="section-title">Research Communities</h2>
+                <p class="section-subtitle">
+                    We actively contribute to and lead initiatives in the global AI research community.
+                </p>
+            </div>
+            <div class="community-grid">
+                <div class="community-card featured">
+                    <div class="community-logo">
+                        <img src="https://avatars.githubusercontent.com/u/54850923?s=200&v=4" alt="Cohere For AI" onerror="this.style.display='none'">
+                    </div>
+                    <h3>Cohere For AI</h3>
+                    <span class="community-role">Core Contributors</span>
+                    <p>Active contributors to Aya, a state-of-the-art multilingual initiative, helping advance AI capabilities for underrepresented languages worldwide.</p>
+                    <a href="https://cohere.com/research" target="_blank" class="community-link">Learn More</a>
+                </div>
+                <div class="community-card">
+                    <div class="community-logo">
+                        <img src="https://huggingface.co/front/assets/huggingface_logo.svg" alt="Hugging Face" onerror="this.style.display='none'">
+                    </div>
+                    <h3>Hugging Face</h3>
+                    <span class="community-role">Open Source Contributors</span>
+                    <p>Contributing to the Transformers library and sharing open-source models and datasets with the community.</p>
+                    <a href="https://huggingface.co" target="_blank" class="community-link">Learn More</a>
+                </div>
+                <div class="community-card">
+                    <div class="community-logo ray-logo">
+                        <img src="images/ray-logo.webp" alt="Ray" style="height: 40px; width: auto;">
+                    </div>
+                    <h3>Ray</h3>
+                    <span class="community-role">Community Contributors</span>
+                    <p>Contributing to distributed computing infrastructure for scaling AI and ML workloads across clusters.</p>
+                    <a href="https://ray.io" target="_blank" class="community-link">Learn More</a>
+                </div>
+                <div class="community-card">
+                    <div class="community-logo vllm-logo">
+                        <img src="https://vllm.ai/vLLM-Logo.svg" alt="vLLM" onerror="this.parentElement.innerHTML='<span style=&quot;font-size:1.5rem;font-weight:700;color:var(--accent-cyan)&quot;>vLLM</span>'">
+                    </div>
+                    <h3>vLLM</h3>
+                    <span class="community-role">Community Contributors</span>
+                    <p>Supporting high-throughput LLM serving infrastructure with PagedAttention for efficient memory management.</p>
+                    <a href="https://vllm.ai" target="_blank" class="community-link">Learn More</a>
+                </div>
+                <div class="community-card">
+                    <div class="community-logo langchain-logo">
+                        <img src="images/langchain-color.png" alt="LangChain" style="height: 40px; width: auto;">
+                    </div>
+                    <h3>LangChain</h3>
+                    <span class="community-role">Community Contributors</span>
+                    <p>Building applications with LLMs through composability, helping developers create powerful AI-powered applications.</p>
+                    <a href="https://langchain.com" target="_blank" class="community-link">Learn More</a>
+                </div>
+                <div class="community-card">
+                    <div class="community-logo pytorch-logo">
+                        <img src="https://pytorch.org/assets/images/pytorch-logo.png" alt="PyTorch" onerror="this.src='https://avatars.githubusercontent.com/u/21003710?s=200&v=4'">
+                    </div>
+                    <h3>PyTorch</h3>
+                    <span class="community-role">Community Members</span>
+                    <p>Active members of the PyTorch ecosystem, contributing to deep learning research and tooling.</p>
+                    <a href="https://pytorch.org" target="_blank" class="community-link">Learn More</a>
+                </div>
+                <div class="community-card">
+                    <div class="community-logo strands-logo">
+                        <svg viewBox="0 0 100 100" fill="none" style="width: 48px; height: 48px;">
+                            <defs>
+                                <linearGradient id="strandsGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#8b5cf6"/>
+                                    <stop offset="100%" style="stop-color:#06b6d4"/>
+                                </linearGradient>
+                            </defs>
+                            <path d="M20 30 Q50 10 80 30 Q50 50 20 30" stroke="url(#strandsGrad)" stroke-width="4" fill="none"/>
+                            <path d="M20 50 Q50 30 80 50 Q50 70 20 50" stroke="url(#strandsGrad)" stroke-width="4" fill="none"/>
+                            <path d="M20 70 Q50 50 80 70 Q50 90 20 70" stroke="url(#strandsGrad)" stroke-width="4" fill="none"/>
+                            <circle cx="50" cy="50" r="8" fill="url(#strandsGrad)"/>
+                        </svg>
+                    </div>
+                    <h3>Strands Agents</h3>
+                    <span class="community-role">Early Adopters</span>
+                    <p>Exploring and building with the Strands Agents SDK for creating production-ready AI agent systems.</p>
+                    <a href="https://strandsagents.com" target="_blank" class="community-link">Learn More</a>
+                </div>
+                <div class="community-card">
+                    <div class="community-logo unsloth-logo">
+                        <img src="https://unsloth.ai/cgi/image/unsloth_sticker_no_shadow_ldN4V4iydw00qSIIWDCUv.png?width=96&quality=80&format=auto" alt="Unsloth" style="height: 56px; width: auto;">
+                    </div>
+                    <h3>Unsloth</h3>
+                    <span class="community-role">Community Users</span>
+                    <p>Using Unsloth for faster LLM fine-tuning with 2x speed and 60% less memory, enabling efficient model training.</p>
+                    <a href="https://unsloth.ai" target="_blank" class="community-link">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="section team" id="team">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our People</span>
+                <h2 class="section-title">Meet the Team</h2>
+                <p class="section-subtitle">
+                    A diverse group of researchers united by a passion for advancing AI.
+                </p>
+            </div>
+            <div class="team-grid">
+                <div class="team-card">
+                    <div class="team-image">
+                        <img src="images/Ram.jpeg" alt="Ram Mohan Rao Kadiyala" class="team-photo">
+                    </div>
+                    <div class="team-info">
+                        <h3>Ram Mohan Rao Kadiyala</h3>
+                        <span class="team-role">Co-Founder & Research Lead</span>
+                        <p>NLP researcher specializing in language models, text classification, and cross-lingual understanding.</p>
+                        <div class="team-links">
+                            <a href="https://www.linkedin.com/in/1024-m/" target="_blank" aria-label="LinkedIn">
+                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <div class="team-image">
+                        <img src="images/sid.jpeg" alt="Siddhant Gupta" class="team-photo">
+                    </div>
+                    <div class="team-info">
+                        <h3>Siddhant Gupta</h3>
+                        <span class="team-role">Co-Founder & ML Engineer</span>
+                        <p>NLP expert focused on language understanding, LLM evaluation, and retrieval systems.</p>
+                        <div class="team-links">
+                            <a href="https://www.linkedin.com/in/sidworks01/" target="_blank" aria-label="LinkedIn">
+                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <div class="team-image">
+                        <img src="images/ankan.jpeg" alt="Ankan Das" class="team-photo">
+                    </div>
+                    <div class="team-info">
+                        <h3>Ankan Das</h3>
+                        <span class="team-role">Research Scientist</span>
+                        <p>Computer vision researcher specializing in image understanding, visual recognition, and multimodal AI.</p>
+                        <div class="team-links">
+                            <a href="https://www.linkedin.com/in/ankanpy/" target="_blank" aria-label="LinkedIn">
+                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <div class="team-image">
+                        <img src="images/jebish.jpeg" alt="Jebish Purbey" class="team-photo">
+                    </div>
+                    <div class="team-info">
+                        <h3>Jebish Purbey</h3>
+                        <span class="team-role">Research Engineer</span>
+                        <p>NLP researcher working on multilingual models, text generation, and language understanding systems.</p>
+                        <div class="team-links">
+                            <a href="https://www.linkedin.com/in/jebish/" target="_blank" aria-label="LinkedIn">
+                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <div class="team-image">
+                        <img src="images/sovit.jpeg" alt="Sovit Rath" class="team-photo">
+                    </div>
+                    <div class="team-info">
+                        <h3>Sovit Rath</h3>
+                        <span class="team-role">Research Scientist</span>
+                        <p>Computer vision expert focused on deep learning for visual understanding, object detection, and image segmentation.</p>
+                        <div class="team-links">
+                            <a href="https://www.linkedin.com/in/sovit-rath/" target="_blank" aria-label="LinkedIn">
+                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <div class="team-image">
+                        <img src="images/suman.jpeg" alt="Suman Debnath" class="team-photo">
+                    </div>
+                    <div class="team-info">
+                        <h3>Suman Debnath</h3>
+                        <span class="team-role">Research Engineer</span>
+                        <p>Expert in distributed systems, distributed training, RAG architectures, and large language model infrastructure.</p>
+                        <div class="team-links">
+                            <a href="https://www.linkedin.com/in/suman-d/" target="_blank" aria-label="LinkedIn">
+                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="section blog" id="blog">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Insights</span>
+                <h2 class="section-title">Latest Articles</h2>
+                <p class="section-subtitle">
+                    Thoughts, tutorials, and insights from our research.
+                </p>
+            </div>
+            <div class="blog-grid single">
+                <article class="blog-card featured full-width">
+                    <div class="blog-image">
+                        <div class="blog-placeholder">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <rect x="2" y="2" width="20" height="8" rx="2"/>
+                                <rect x="2" y="14" width="20" height="8" rx="2"/>
+                                <line x1="6" y1="6" x2="6.01" y2="6"/>
+                                <line x1="6" y1="18" x2="6.01" y2="18"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">Nov 30, 2025</span>
+                            <span class="blog-category">Distributed Training</span>
+                        </div>
+                        <h3>From Single GPU to Clusters: A Practical Journey into Distributed Training</h3>
+                        <p>A comprehensive guide exploring distributed training techniques for scaling deep learning models across multiple GPUs using PyTorch, Ray, ZeRO, and FSDP. Learn about memory bottlenecks, gradient checkpointing, data parallelism, and the ZeRO optimizer stages.</p>
+                        <a href="https://debnsuma.github.io/my-blog/posts/distributed-training-from-scratch/" target="_blank" class="blog-link">Read More</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cohorts Section -->
+    <section class="section cohorts" id="cohorts">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Learn With Us</span>
+                <h2 class="section-title">Upcoming Cohorts</h2>
+                <p class="section-subtitle">
+                    Hands-on training programs led by our research team on cutting-edge AI topics.
+                </p>
+            </div>
+            <div class="cohorts-grid">
+                <div class="cohort-card">
+                    <div class="cohort-status live">Live</div>
+                    <div class="cohort-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                            <path d="M2 17l10 5 10-5"/>
+                            <path d="M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3>LLM Engineering Bootcamp</h3>
+                    <p class="cohort-desc">Master the art of building with large language models. From prompt engineering to RAG systems and fine-tuning.</p>
+                    <div class="cohort-details">
+                        <div class="cohort-detail">
+                            <span class="detail-label">Duration</span>
+                            <span class="detail-value">8 weeks</span>
+                        </div>
+                        <div class="cohort-detail">
+                            <span class="detail-label">Starts</span>
+                            <span class="detail-value">Jan 15, 2025</span>
+                        </div>
+                        <div class="cohort-detail">
+                            <span class="detail-label">Format</span>
+                            <span class="detail-value">Live + Projects</span>
+                        </div>
+                    </div>
+                    <div class="cohort-topics">
+                        <span>Prompt Engineering</span>
+                        <span>RAG</span>
+                        <span>Fine-tuning</span>
+                        <span>Evaluation</span>
+                    </div>
+                    <a href="#" class="btn btn-primary cohort-btn">Apply Now</a>
+                </div>
+                <div class="cohort-card">
+                    <div class="cohort-status upcoming">Upcoming</div>
+                    <div class="cohort-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="3"/>
+                            <path d="M12 1v6m0 6v10"/>
+                            <path d="M1 12h6m6 0h10"/>
+                            <path d="M4.22 4.22l4.24 4.24m7.08 7.08l4.24 4.24"/>
+                            <path d="M19.78 4.22l-4.24 4.24m-7.08 7.08l-4.24 4.24"/>
+                        </svg>
+                    </div>
+                    <h3>AI Agents Deep Dive</h3>
+                    <p class="cohort-desc">Build autonomous AI agents from scratch. Learn agent architectures, tool use, memory systems, and multi-agent collaboration.</p>
+                    <div class="cohort-details">
+                        <div class="cohort-detail">
+                            <span class="detail-label">Duration</span>
+                            <span class="detail-value">6 weeks</span>
+                        </div>
+                        <div class="cohort-detail">
+                            <span class="detail-label">Starts</span>
+                            <span class="detail-value">Feb 20, 2025</span>
+                        </div>
+                        <div class="cohort-detail">
+                            <span class="detail-label">Format</span>
+                            <span class="detail-value">Live + Projects</span>
+                        </div>
+                    </div>
+                    <div class="cohort-topics">
+                        <span>ReAct</span>
+                        <span>Tool Use</span>
+                        <span>Memory</span>
+                        <span>Multi-Agent</span>
+                    </div>
+                    <a href="#" class="btn btn-secondary cohort-btn">Join Waitlist</a>
+                </div>
+                <div class="cohort-card">
+                    <div class="cohort-status upcoming">Upcoming</div>
+                    <div class="cohort-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="2" width="20" height="8" rx="2"/>
+                            <rect x="2" y="14" width="20" height="8" rx="2"/>
+                            <line x1="6" y1="6" x2="6.01" y2="6"/>
+                            <line x1="6" y1="18" x2="6.01" y2="18"/>
+                        </svg>
+                    </div>
+                    <h3>Distributed Training Masterclass</h3>
+                    <p class="cohort-desc">Scale your models to billions of parameters. Learn data, tensor, and pipeline parallelism with DeepSpeed and FSDP.</p>
+                    <div class="cohort-details">
+                        <div class="cohort-detail">
+                            <span class="detail-label">Duration</span>
+                            <span class="detail-value">4 weeks</span>
+                        </div>
+                        <div class="cohort-detail">
+                            <span class="detail-label">Starts</span>
+                            <span class="detail-value">Mar 10, 2025</span>
+                        </div>
+                        <div class="cohort-detail">
+                            <span class="detail-label">Format</span>
+                            <span class="detail-value">Live + Labs</span>
+                        </div>
+                    </div>
+                    <div class="cohort-topics">
+                        <span>DeepSpeed</span>
+                        <span>FSDP</span>
+                        <span>ZeRO</span>
+                        <span>Mixed Precision</span>
+                    </div>
+                    <a href="#" class="btn btn-secondary cohort-btn">Join Waitlist</a>
+                </div>
+                <div class="cohort-card">
+                    <div class="cohort-status upcoming">Upcoming</div>
+                    <div class="cohort-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                            <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+                            <line x1="12" y1="22.08" x2="12" y2="12"/>
+                        </svg>
+                    </div>
+                    <h3>Deep Learning Foundations</h3>
+                    <p class="cohort-desc">Build strong foundations in deep learning. From neural network basics to modern architectures like Transformers and diffusion models.</p>
+                    <div class="cohort-details">
+                        <div class="cohort-detail">
+                            <span class="detail-label">Duration</span>
+                            <span class="detail-value">10 weeks</span>
+                        </div>
+                        <div class="cohort-detail">
+                            <span class="detail-label">Starts</span>
+                            <span class="detail-value">Apr 1, 2025</span>
+                        </div>
+                        <div class="cohort-detail">
+                            <span class="detail-label">Format</span>
+                            <span class="detail-value">Live + Assignments</span>
+                        </div>
+                    </div>
+                    <div class="cohort-topics">
+                        <span>PyTorch</span>
+                        <span>CNNs</span>
+                        <span>Transformers</span>
+                        <span>Diffusion</span>
+                    </div>
+                    <a href="#" class="btn btn-secondary cohort-btn">Join Waitlist</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Shape the Future of AI?</h2>
+                <p>Join our research community and contribute to cutting-edge AI research.</p>
+                <div class="cta-buttons">
+                    <a href="#cohorts" class="btn btn-primary">Join a Cohort</a>
+                    <a href="mailto:hello@m2ai.research" class="btn btn-outline">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">m2<span>ai</span></a>
+                    <p>Advancing AI through open research and collaboration.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="GitHub">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                        </a>
+                        <a href="#" aria-label="Twitter">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                        </a>
+                        <a href="#" aria-label="LinkedIn">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Research</h4>
+                        <ul>
+                            <li><a href="#research">Areas</a></li>
+                            <li><a href="#publications">Publications</a></li>
+                            <li><a href="#community">Community</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Programs</h4>
+                        <ul>
+                            <li><a href="#cohorts">Cohorts</a></li>
+                            <li><a href="#blog">Blog</a></li>
+                            <li><a href="#">Resources</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="#team">Team</a></li>
+                            <li><a href="#">Careers</a></li>
+                            <li><a href="#">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 m2ai Research Lab. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
